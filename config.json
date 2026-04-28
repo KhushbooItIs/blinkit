@@ -1,0 +1,54 @@
+{
+  "auth_key": "c761ec3633c22afad934fb17a66385c1c06c5472b4898b866b7306186d0bb477",
+  "proxy_url": "",
+  "max_pages": 3,
+  "max_feed_pages": 5,
+  "keywords": [
+    "protein bars",
+    "shampoo",
+    "diapers",
+    "peanut butter"
+  ],
+  "locations": [
+    {
+      "name": "South Delhi - Hauz Khas",
+      "lat": 28.5494,
+      "lon": 77.2001
+    },
+    {
+      "name": "South Delhi - Saket",
+      "lat": 28.5244,
+      "lon": 77.2066
+    },
+    {
+      "name": "North Delhi - Rohini",
+      "lat": 28.7495,
+      "lon": 77.0736
+    },
+    {
+      "name": "Bangalore - Koramangala",
+      "lat": 12.9352,
+      "lon": 77.6245
+    },
+    {
+      "name": "Bangalore - Indiranagar",
+      "lat": 12.9784,
+      "lon": 77.6408
+    },
+    {
+      "name": "Mumbai - Bandra",
+      "lat": 19.0596,
+      "lon": 72.8295
+    },
+    {
+      "name": "Mumbai - Powai",
+      "lat": 19.1176,
+      "lon": 72.9060
+    },
+    {
+      "name": "Gurgaon - DLF Phase 1",
+      "lat": 28.4817,
+      "lon": 77.0911
+    }
+  ]
+}
